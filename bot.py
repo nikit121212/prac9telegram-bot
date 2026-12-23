@@ -11,8 +11,8 @@ from telegram.ext import (
 logging.basicConfig(level=logging.INFO,
     format="%(asctime)s - %(name)s - %(levelname)s - %(message)s")
 
-TOKEN = os.environ.get("BOT_TOKEN", "9220726940:AAEPAH-fFrAc9dAgsx8mHa4uYhFrcr58Zzk")
-EXAM_DATE = date(2027, 1, 20)  # дата начала сессии
+TOKEN = os.getenv("BOT_TOKEN")
+EXAM_DATE = date(2027, 1, 20)
 
 SCHEDULE = {
     "понедельник": "Математика, Информатика, Физика",
